@@ -1,5 +1,7 @@
 # Lab 7: Sensitivity Analysis and Scenario Discovery
 
+*Instructor:* Jimmy Butler
+
 Hello! This repository contains teaching materials on the topic of sensitivity analysis and scenario discovery for the Winter 2027 offering of *ENGG199: Decision Analysis for Wicked Climate Problems* at Dartmouth. In particular, the repository is organized as follows:
 
 + `lab07.ipynb`: the Jupyter notebook to work through for the lab. 

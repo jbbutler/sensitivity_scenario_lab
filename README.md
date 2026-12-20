@@ -8,7 +8,7 @@ Hello! This repository contains teaching materials on the topic of sensitivity a
 
 ## How to Do the Lab
 
-This lab will adopt a *flipped classroom* approach. In advance of the lab session, please run through the content in the `lab07.ipynb` notebook and attempt the exercises (at least the ones you can do solo). As you work through the content, think of any questions or issues you have with the material, code, etc.; we will spend the lab session addressing these.
+This lab will adopt a *flipped classroom* approach. In advance of the lab session, please run through the content in the `lab07.ipynb` notebook and attempt the exercises (at least the ones you can do solo). As you work through the content, think of any questions or issues you have with the material, code, etc.; we will spend the lab session addressing these. The solutions notebook is there for your reference. Of course, I recommend looking there after you have given each exercise a substantial attempt.
 
 ## The Homework
 

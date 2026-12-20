@@ -12,4 +12,4 @@ This lab will adopt a *flipped classroom* approach. In advance of the lab sessio
 
 ## The Homework
 
-There is a companion homework assignment to this lab material. The homework will be due on **<insert HW due date>**
+There is a companion homework assignment to this lab material. The homework will be due on **TODO: insert HW due date**

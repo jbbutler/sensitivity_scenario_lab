@@ -1,0 +1,13 @@
+name: sensitivity-scenario-lab
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  # modeling and plotting
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - seaborn>=0.13.2
+  # for use in Jupyter notebook
+  - ipykernel
